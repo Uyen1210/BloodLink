@@ -1,0 +1,35 @@
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Temporary and backup files
+*.log
+*.old
+
+# Environment and sensitive information
+.env
+.env.*
+!.env.example
+
+# Personal files
+*.pem
+*.key
